@@ -1,0 +1,198 @@
+:root {
+    --primary-color: #11999e;
+    --secondary: #81dd90;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    width: 1200px;
+    margin: 0 auto;
+}
+
+header {
+    display:flex;
+    align-items: center;
+    gap: 50px;
+    padding: 20px;
+}
+
+header label, #news label {
+    display: none
+}
+
+header input, #news input {
+    height: 30px;
+    border: solid 2px var(--secondary);
+}
+
+button {
+    height : 36px;
+    border: solid 2px var(--secondary);
+    background-color: var(--primary-color);
+    text-transform: uppercase;
+    color: #fff;
+    cursor: pointer;
+}
+
+nav{
+        background-color: #11999e;
+        padding-bottom: 30px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+    justify-content: center;
+    height: 30px;
+    margin: 0;
+   
+}
+
+nav ul li a {
+    text-decoration: none;
+    text-transform: uppercase;
+    color: #fff;
+    height: 100%;  
+    padding: 20px;  
+}
+
+nav ul li {
+    display: flex;
+    height: 100%;
+}
+
+nav a:hover {
+    background-color: #fff;
+    color: #11999e;
+}
+
+#introduction, #latest-books, #categories, #news, footer p{
+    margin: 0 auto;
+    text-align: center;
+}
+
+h1 {
+    color: var(--secondary);
+    text-transform: uppercase;
+    font-size: 25px;
+}
+
+#introduction a {
+    text-transform: uppercase;
+    color: #fff;
+    background-color: var(--primary-color);
+    border: var(--secondary) solid 2px;
+    text-decoration: none;
+    padding: 10px;
+}
+
+#introduction {
+    border-bottom: 3px solid var(--secondary);
+    padding-bottom: 35px;
+}
+
+#latest-books h2 {
+    text-transform: uppercase;
+    color: var(--secondary);
+    font-size: 22px;
+}
+
+#latest-books div {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 5px;
+}
+
+#latest-books {
+    border-bottom: 3px solid var(--secondary);
+    padding-bottom: 35px;
+}
+
+#contact {
+    width: 30%;
+    margin: 20px auto;
+
+}
+
+#contact h2 {
+    text-transform: uppercase;
+    color: var(--secondary);
+    font-size: 22px;
+    text-align: center;
+}
+
+#contact p {
+    margin: 0;
+}
+
+#contact select, #contact textarea {
+    width: 400px;
+}
+
+#contact form {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px;
+}
+
+#contact button {
+    width: 50px;
+    margin-left:0
+    
+}
+
+#categories {
+    background-color: var(--primary-color);
+    padding: 30px;
+}
+
+#categories h2 {
+    text-transform: uppercase;
+    color: #fff;
+    font-size: 22px;
+}
+
+#categories ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+    justify-content: center;
+}
+
+#categories ul a {
+    color: #fff;
+    font-weight: bold;
+}
+
+#news {
+    padding-bottom: 15px;
+}
+
+#news h2 {
+    text-transform: uppercase;
+    color: var(--secondary);
+    font-size: 22px;
+}
+
+footer {
+    background-color: var(--primary-color);
+    color: #fff;
+    padding: 20px;
+}
+
+footer ul {
+    display: flex;
+    gap: 10px;
+}
+
+footer ul li {
+    list-style: none;
+}
+
+footer a {
+    text-decoration: none;
+    color: #fff;
+}

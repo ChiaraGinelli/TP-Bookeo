@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bookeo</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <header>
+      <img src="images/logo-bookeo.jpg" alt="logo bookeo" width="100px" />
+      <form action="">
+        <label for="search">Search</label>
+        <input type="text" name="search" id="search" placeholder="Search..." />
+        <button>Ok</button>
+      </form>
+    </header>
+
+    <nav>
+      <ul>
+        <li><a href="#introduction">Introduction</a></li>
+        <li><a href="#latest-books">Latest books</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <main>
+      <section id="introduction">
+        <h1>Welcome to Bookeo website</h1>
+        <img src="images/logo-bookeo.jpg" alt="logo bookeo" width="200px" />
+        <p>
+          Bookeo is a comprehensive website that offers a platform for reviewing
+          books, comics, and manga. It is an excellent resource for book lovers
+          who are always on the lookout for new titles to add to their reading
+          lists. Bookeo is designed to be user-friendly, making it easy for
+          anyone to use and navigate. The website provides an extensive
+          collection of reviews, covering a wide range of genres, from fiction
+          to non-fiction, sci-fi to romance, and everything in between. Whether
+          you are looking for recommendations on the latest bestsellers or
+          hidden gems, Bookeo has got you covered.
+        </p>
+        <a href="#latest-books">Discover out latest books</a>
+      </section>
+      <section id="latest-books">
+        <h2>Latest books</h2>
+        <div>
+          <img src="images/1-1984.jpg" alt="livre 1984" height="200px" />
+          <img
+            src="images/2-histoires-courtes.jpg"
+            alt="livre histoires courtes"
+            height="200px"
+          />
+          <img
+            src="images/3-zai-zai-zai-zai.jpg"
+            alt="livre zai zai zai zai"
+            height="200px"
+          />
+        </div>
+      </section>
+      <section id="contact">
+        <h2>Contact</h2>
+        <form action="">
+          <div>
+            <label for="topic">Select a topic</label>
+          </div>
+          <div>
+            <select name="topic" id="topic">
+              <option value="customer-service">Customer Service</option>
+            </select>
+          </div>
+          <div>
+            <label for="message">Your message</label>
+          </div>
+          <div>
+            <textarea name="message" id="message" rows="10"></textarea>
+          </div>
+          <button>Send</button>
+        </form>
+      </section>
+      <section id="categories">
+        <h2>Categories</h2>
+        <div>
+          <ul>
+            <li><a href="#">Thriller</a></li>
+            <li><a href="#">Science-Fiction</a></li>
+            <li><a href="#">Manga</a></li>
+            <li><a href="#">Comics</a></li>
+          </ul>
+        </div>
+      </section>
+      <section id="news">
+        <h2>Subscribe to our newsletter</h2>
+        <form action="">
+            <label for="email">Email</label>
+            <input type="email" name="email" id="email" placeholder="example@example.com">
+            <button>Subscribe</button>
+        </form>
+      </section>
+    </main>
+    <footer>
+        <ul>
+            <li><a href="#introduction">Introduction</a></li>
+            <li><a href="#latest-books">Latest books</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <p>
+            Copyright ©2023 Bookeo Website
+        </p>
+        <p>
+            <a href="#">Terms of Service</a> <a href="#">Privacy Policy</a>
+        </p>
+    </footer>
+  </body>
+</html>
